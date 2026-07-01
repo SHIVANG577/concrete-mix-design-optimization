@@ -4,7 +4,7 @@ An AI-powered web application that recommends an optimized concrete mix for a de
 
 ## 🌐 Live Demo
 
-🔗 https://concrete-mix-design-optimization-aij6z8slkwoav2a6xkcqvx.streamlit.app/
+🔗[ https://concrete-mix-design-optimization-aij6z8slkwoav2a6xkcqvx.streamlit.app/](https://concrete-mix-design-optimization-ajj6z8slkwoav2a6xkcqvx.streamlit.app/)
 
 ---
 
